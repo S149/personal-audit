@@ -1,0 +1,16 @@
+import type { Metadata, Viewport } from "next";
+import "./globals.css";
+
+export const metadata: Metadata = { title: "Особистий облік", robots: { index: false, follow: false } };
+export const viewport: Viewport = { width: "device-width", initialScale: 1 };
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <html lang="uk">
+      {/* Browser extensions (e.g. Grammarly) add attributes to body before React loads. */}
+      <body suppressHydrationWarning>
+        <main className="mx-auto max-w-md px-4 pt-4 pb-24">{children}</main>
+      </body>
+    </html>
+  );
+}

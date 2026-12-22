@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@layer base {
+  :root { color-scheme: light dark; }
+  body { @apply bg-neutral-100 text-neutral-900 dark:bg-neutral-950 dark:text-neutral-100; }
+}
+
+@layer components {
+  .card { @apply rounded-xl bg-white p-4 shadow-sm dark:bg-neutral-900; }
+  /* 16px text stops iOS from zooming into inputs. */
+  .input { @apply block w-full min-w-0 rounded-lg border border-neutral-300 bg-white px-3 py-2 text-base dark:border-neutral-700 dark:bg-neutral-900; }
+  .button { @apply block rounded-lg bg-indigo-600 px-4 py-3 text-center font-medium text-white disabled:opacity-60; }
+}
