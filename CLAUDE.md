@@ -2,6 +2,8 @@
 
 A personal web app for a single user: FOP (Ukrainian sole proprietor) records, payments for drum lessons and the gym, and body measurements. See [README.md](README.md) for the description and plan.
 
+@AGENTS.md
+
 ## Language
 
 - The project is kept in English: code, identifiers, comments, documentation, commit messages, branch names and pull requests.
